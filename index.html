@@ -1,0 +1,153 @@
+<!-- filename: index.html-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Multi Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<script>
+  function adaptBodyPadding() {
+    const header = document.querySelector('header');
+    if (!header) return;
+    const h = header.getBoundingClientRect().height;
+    document.body.style.paddingTop = h + 'px';
+  }
+  window.addEventListener('load', adaptBodyPadding);
+  window.addEventListener('resize', adaptBodyPadding);
+</script>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1>AS Multi Services</h1>
+
+            <nav>
+                <a href="#accueil">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#horaires">Horaires</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+       <div class="overlay">
+            <h2>AS Multi Services</h2>
+            <p>Votre épicerie de proximité à Sarcelles</p>
+
+            <a href="#contact" class="btn">Nous contacter</a>
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="apropos" class="section">
+        <div class="container">
+            <h2>À propos</h2>
+
+            <p>
+                Bienvenue chez AS Multi Services, votre épicerie de proximité située
+                au cœur de Sarcelles.
+            </p>
+
+            <p>
+                Nous proposons une large sélection de produits du quotidien afin de
+                répondre aux besoins de nos clients avec un service rapide,
+                pratique et chaleureux. <br>
+                Nous proposons également un service de dépôt et retrait de colis en point relais (Mondial Relay).
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+
+        <div class="card">
+            <i class="fas fa-shopping-basket"></i>
+            <h3>Produits du quotidien</h3>
+            <p>Tout le nécessaire pour vos courses.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-store"></i>
+            <h3>Commerce de proximité</h3>
+            <p>Un magasin accessible à tous.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-clock"></i>
+            <h3>Horaires pratiques</h3>
+            <p>Ouvert du lundi au samedi.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-shipping-fast" aria-hidden="true"></i>
+            <h3>Point relais / Colis</h3>
+            <p>Dépôt et retrait de colis - Mondial Relay.</p>
+        </div>
+
+    </section>
+
+    <!-- HORAIRES -->
+    <section id="horaires" class="section">
+        <div class="container">
+
+            <h2>Horaires d'ouverture</h2>
+
+            <table>
+                <tr><td>Lundi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Mardi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Mercredi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Jeudi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Vendredi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Samedi</td><td>09h00 - 20h00</td></tr>
+                <tr><td>Dimanche</td><td>Fermé</td></tr>
+            </table>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container">
+
+            <h2>Nous contacter</h2>
+
+            <p><strong>Adresse :</strong><br>
+                14 rue Théodore Bullier<br>
+                95200 Sarcelles
+            </p>
+
+            <p>
+                <strong>Téléphone :</strong><br>
+                07 46 57 65 58
+            </p>
+
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps?q=14+rue+Théodore+Bullier+95200+Sarcelles&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 AS Multi Services - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
